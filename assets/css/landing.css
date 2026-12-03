@@ -80,3 +80,9 @@
   .brand{font-size:22px;gap:9px}
   .brand-logo{width:30px;height:30px;flex-basis:30px}
 }
+
+/* Header v2 final layout guard */
+.site-header .linkedin-link svg{width:20px!important;height:20px!important;min-width:20px!important;max-width:20px!important;min-height:20px!important;max-height:20px!important}
+.site-header .header-inner{flex-wrap:nowrap!important}
+.site-header .header-actions{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:12px!important;flex:0 0 auto!important;white-space:nowrap!important}
+.site-header .header-cta{white-space:nowrap!important;flex:0 0 auto!important;height:42px!important;min-height:42px!important}
